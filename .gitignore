@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Project data
+data/indexes/*.faiss
+data/indexes/*.json
+data/repos/*
+!data/repos/.gitkeep
+!data/indexes/.gitkeep
